@@ -1,70 +1,455 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
   </head>
   <body>
-  <nav class="navbar navbar-expand-lg bg-danger-subtle">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#"><img src="images/shoes-logo.png" class="img-fluid" alt="logo" width="100px" height="50px"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Menu</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contact Us</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
+    <!-- Header Start -->
+    <header>
+      <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+          <img
+            src="images/logo (1).png"
+            alt="Bootstrap"
+            width="60"
+            height="25"
+          />
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active bg-danger border border-warning"
+                  aria-current="page"
+                  href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shoes.html">Shoes</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="products.html">Bulk Orders</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-danger" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Header End -->
+    <!-- Main Start -->
+    <main>
+      <!-- Slider Section Strat -->
+      <section>
+        <div
+          id="carouselExampleInterval"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000">
+              <img
+                src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (1).jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+              <img
+                src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (2).jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+              <img
+                src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (3).jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      <!-- Slider Section End -->
+
+      <!-- About Section Strat -->
+      <section class="bg-danger">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-5 p-3">
+              <img src="images/shoess.jpeg" alt="" />
+            </div>
+            <div class="col-md-7 p-3">
+              <h2 class="text-white">About Us</h2>
+              <p class="text-white">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore
+                omnis error totam eius officiis neque! Delectus saepe
+                praesentium minus suscipit debitis, laudantium porro,
+                consectetur itaque rerum ratione dolore, culpa fuga. sit amet
+                consectetur adipisicing elit. Labore omnis error totam eius
+                officiis neque! Delectus saepe praesentium minus suscipit
+                debitis, laudantium porro, consectetur itaque rerum ratione
+                dolore, culpa fuga
+              </p>
+              <p class="text-white">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Molestias eligendi, tempora vitae, repellendus reprehenderit
+                temporibus sunt laboriosam laborum maxime eveniet consectetur
+                aperiam quidem at voluptatum explicabo beatae dolorum, omnis
+                itaque.
+              </p>
+              <a href="about.html">
+                <button class="btn btn-dark">More Info...</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section End -->
+      <style>
+        .card:hover {
+          background-color: red;
+          color: white;
+        }
+      </style>
+
+      <!-- Product Section Start -->
+      <section class="bg-dark">
+        <div class="container-fluid pb-4">
+          <div class="row">
+            <h2 class="text-white p-4">Our Product</h2>
+            <div class="col-md-3">
+              <div class="card">
+                <img src="images/shoes01.webp" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Sneakers</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img src="images/shoes02.webp" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Sport Shoes</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img src="images/shoes03.webp" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Huge Shoes</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img src="images/shoes04.webp" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">BaseballS</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Section End -->
+    </main>
+    <!-- Footer Start -->
+    <!-- Footer Start -->
+
+    <footer
+      style="
+        background-color: #dc3545;
+        color: white;
+        padding: 70px 7% 50px;
+        font-family: Arial, sans-serif;
+      "
+    >
+      <div
+        style="
+          max-width: 1300px;
+          margin: auto;
+          display: grid;
+          grid-template-columns: 1.5fr 1fr 1fr;
+        "
+      >
+        <!-- Column 1 -->
+
+        <div style="padding-right: 70px">
+          <h1
+            style="
+              font-size: 60px;
+              font-weight: 500;
+              letter-spacing: 4px;
+              margin: 0;
+            "
+          >
+            LATUR BRAND SHOES<span style="font-size: 12px; vertical-align: top"
+              >™</span
+            >
+          </h1>
+
+          <p
+            style="
+              font-size: 11px;
+              color: #b5bdc9;
+              letter-spacing: 1px;
+              margin-top: 5px;
+            "
+          >
+            CRAFT AND COMFORT. FINELY BLENDED.
+          </p>
+
+          <p
+            style="
+              margin-top: 30px;
+              max-width: 350px;
+              font-size: 16px;
+              line-height: 1.7;
+              color: #d6dce5;
+            "
+          >
+            Premium handcrafted leather footwear with braid-led identity.
+          </p>
+
+          <!-- Social Icons -->
+          <div style="display: flex; gap: 15px; margin-top: 25px">
+            <a
+              href="#"
+              style="
+                width: 45px;
+                height: 45px;
+                border: 1px solid #5b6c86;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: white;
+                text-decoration: none;
+              "
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a
+              href="#"
+              style="
+                width: 45px;
+                height: 45px;
+                border: 1px solid #5b6c86;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: white;
+                text-decoration: none;
+              "
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a
+              href="#"
+              style="
+                width: 45px;
+                height: 45px;
+                border: 1px solid #5b6c86;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: white;
+                text-decoration: none;
+              "
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+
+        <div style="border-left: 1px solid #4b668d; padding-left: 70px">
+          <h3 style="font-size: 15px; margin-bottom: 25px">SITEMAP</h3>
+
+          <a
+            href="#"
+            style="
+              display: block;
+              color: #d6dce5;
+              text-decoration: none;
+              margin-bottom: 15px;
+            "
+          >
+            Hassle-Free 7-Day Exchange
           </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">My Account</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search"> 
-        <button class="btn btn-outline-"  type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-</nav>
-<main>
-  <section>
-    <div id="carouselExampleSlidesOnly" class="carousel slide">
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (1).jpeg" class="d-block w-100 active" alt="...">
-    </div>
-    <div class="carousel-item">
-      <img src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (2).jpeg" class="d-block w-100" alt="...">
-    </div>
-    <div class="carousel-item">
-      <img src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM (3).jpeg" class="d-block w-100" alt="...">
-    </div>
-    <div class="carousel-item">
-      <img src="images/WhatsApp Image 2026-09-03 at 1.28.07 PM.jpeg" class="d-block w-100" alt="...">
-    </div>
-  </div>
-</div>
-  </section>
-<main>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+          <a
+            href="#"
+            style="
+              display: block;
+              color: #d6dce5;
+              text-decoration: none;
+              margin-bottom: 15px;
+            "
+          >
+            Shop
+          </a>
+
+          <a
+            href="#"
+            style="
+              display: block;
+              color: #d6dce5;
+              text-decoration: none;
+              margin-bottom: 15px;
+            "
+          >
+            Founder's Note
+          </a>
+
+          <a
+            href="#"
+            style="
+              display: block;
+              color: #d6dce5;
+              text-decoration: none;
+              margin-bottom: 15px;
+            "
+          >
+            Our Process
+          </a>
+
+          <a
+            href="#"
+            style="display: block; color: #d6dce5; text-decoration: none"
+          >
+            Braidology
+          </a>
+        </div>
+
+        <!-- Column 3 -->
+
+        <div style="border-left: 1px solid #4b668d; padding-left: 70px">
+          <h3 style="font-size: 15px; margin-bottom: 25px">CONTACT</h3>
+
+          <p style="color: #d6dce5; font-size: 15px; margin-bottom: 18px">
+            customercare@veniworld.com
+          </p>
+
+          <p style="color: #d6dce5; font-size: 15px; margin-bottom: 18px">
+            +91 97310 73110
+          </p>
+
+          <h3 style="font-size: 15px; margin-top: 40px; margin-bottom: 25px">
+            USEFUL LINKS
+          </h3>
+
+          <a
+            href="#"
+            style="
+              display: block;
+              color: #d6dce5;
+              text-decoration: none;
+              margin-bottom: 15px;
+            "
+          >
+            Shipping Policy
+          </a>
+
+          <a
+            href="#"
+            style="display: block; color: #d6dce5; text-decoration: none"
+          >
+            FAQs
+          </a>
+
+          <p style="margin-top: 35px; font-weight: bold; color: #d6dce5">
+            © 2026 Venii
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Footer End -->
+    <!-- Footer End -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>
