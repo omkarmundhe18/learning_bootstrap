@@ -196,6 +196,50 @@
 
     }
 
+   
+
+  /* ================= SHOE CARD ================= */
+
+  .card {
+    border-radius: 12px;
+    overflow: hidden;
+
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+
+  /* ================= CARD HOVER LIFT ================= */
+
+  .card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+
+  }
+
+
+  /* ================= CARD IMAGE ================= */
+
+  .card-img-top {
+
+    transition: transform 0.4s ease;
+
+  }
+
+
+  /* IMAGE SLIGHT ZOOM */
+
+  .card:hover .card-img-top {
+
+    transform: scale(1.04);
+
+  }
+
+</style>
+
   </style>
 
   <!-- ================= CSS END ================= -->
@@ -2414,6 +2458,8 @@
 
 
 <!-- ================= BOOTSTRAP JS ================= -->
+
+
 
 <script
   src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">

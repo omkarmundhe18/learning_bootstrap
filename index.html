@@ -332,132 +332,371 @@
         }
       </style>
 
-      <!-- Trending Shoes Start -->
+      <!-- ================= CSS START ================= -->
 
-      <section
-        style="padding: 60px 30px; background-color: white; color: black"
-      >
-        <div class="container">
-          <h1
-            class="text-center"
-            style="font-weight: bold; margin-bottom: 10px"
-          >
-            TRENDING SHOES
-          </h1>
+<style>
 
-          <p class="text-center text-muted" style="margin-bottom: 40px">
-            Explore Our Most Popular Shoe Collection
-          </p>
+/* ================= TRENDING SHOES ================= */
 
-          <div class="row">
-            <!-- Shoe 1 -->
-            <div class="col-md-3 p-3">
-              <div
-                class="card shadow"
-                style="border: none; border-radius: 10px"
-              >
-                <img
-                  src="images/shoesR1.jpeg"
-                  class="card-img-top"
-                  alt="Shoe"
-                  style="height: 220px; object-fit: cover"
-                />
+.trending-shoes {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
 
-                <div class="card-body text-center">
-                  <h5>Running Shoes</h5>
 
-                  <p style="color: #dc3545; font-size: 18px">₹2,999</p>
+/* ================= HEADING ================= */
 
-                  <button class="btn btn-danger">
-                    <i class="bi bi-cart-plus"></i>
-                    Add to Cart
-                  </button>
-                </div>
-              </div>
-            </div>
+.trending-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #212529;
+}
 
-            <!-- Shoe 2 -->
-            <div class="col-md-3 p-3">
-              <div
-                class="card shadow"
-                style="border: none; border-radius: 10px"
-              >
-                <img
-                  src="images/shoesR2.jpeg"
-                  class="card-img-top"
-                  alt="Shoe"
-                  style="height: 220px; object-fit: cover"
-                />
+.trending-title span {
+  color: #dc3545;
+}
 
-                <div class="card-body text-center">
-                  <h5>Sports Shoes</h5>
 
-                  <p style="color: #dc3545; font-size: 18px">₹3,499</p>
+/* ================= SUBTITLE ================= */
 
-                  <button class="btn btn-danger">
-                    <i class="bi bi-cart-plus"></i>
-                    Add to Cart
-                  </button>
-                </div>
-              </div>
-            </div>
+.trending-subtitle {
+  color: #6c757d;
+  margin-bottom: 40px;
+}
 
-            <!-- Shoe 3 -->
-            <div class="col-md-3 p-3">
-              <div
-                class="card shadow"
-                style="border: none; border-radius: 10px"
-              >
-                <img
-                  src="images//shoesR3.jpeg"
-                  class="card-img-top"
-                  alt="Shoe"
-                  style="height: 220px; object-fit: cover"
-                />
 
-                <div class="card-body text-center">
-                  <h5>Casual Shoes</h5>
+/* ================= PRODUCT CARD ================= */
 
-                  <p style="color: #dc3545; font-size: 18px">₹2,499</p>
+.product-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  transition: all 0.3s ease;
+}
 
-                  <button class="btn btn-danger">
-                    <i class="bi bi-cart-plus"></i>
-                    Add to Cart
-                  </button>
-                </div>
-              </div>
-            </div>
 
-            <!-- Shoe 4 -->
-            <div class="col-md-3 p-3">
-              <div
-                class="card shadow"
-                style="border: none; border-radius: 10px"
-              >
-                <img
-                  src="images/shoesR4.jpeg"
-                  class="card-img-top"
-                  alt="Shoe"
-                  style="height: 220px; object-fit: cover"
-                />
+/* ================= CARD HOVER ================= */
 
-                <div class="card-body text-center">
-                  <h5>Premium Shoes</h5>
+.product-card:hover {
+  transform: translateY(-8px);
+  background-color: white !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2) !important;
+}
 
-                  <p style="color: #dc3545; font-size: 18px">₹4,999</p>
 
-                  <button class="btn btn-danger">
-                    <i class="bi bi-cart-plus"></i>
-                    Add to Cart
-                  </button>
-                </div>
-              </div>
-            </div>
+/* ================= IMAGE ================= */
+
+.product-card img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+
+/* ================= IMAGE HOVER ================= */
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+
+/* ================= CARD BODY ================= */
+
+.product-card .card-body {
+  background-color: white;
+  color: #212529;
+  padding: 25px;
+}
+
+
+/* ================= PRODUCT TITLE ================= */
+
+.product-card h4 {
+  font-weight: bold;
+  color: #212529;
+}
+
+
+/* ================= PRODUCT PRICE ================= */
+
+.product-card .price {
+  color: #dc3545;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
+/* ================= BUTTON ================= */
+
+.product-card .btn {
+  background-color: #dc3545;
+  border: none;
+  padding: 10px;
+  font-weight: 500;
+}
+
+
+/* ================= BUTTON HOVER ================= */
+
+.product-card .btn:hover {
+  background-color: #bb2d3b;
+}
+
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 768px) {
+
+  .trending-shoes {
+    padding: 50px 15px;
+  }
+
+  .trending-title {
+    font-size: 28px;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+
+}
+
+</style>
+
+<!-- ================= CSS END ================= -->
+
+
+<!-- ================= TRENDING SHOES START ================= -->
+
+<section class="trending-shoes">
+
+  <div class="container">
+
+
+    <!-- HEADING -->
+
+    <h1 class="text-center trending-title">
+
+      TRENDING <span>SHOES</span>
+
+    </h1>
+
+
+    <!-- SUBTITLE -->
+
+    <p class="text-center trending-subtitle">
+
+      Explore Our Most Popular Shoe Collection
+
+    </p>
+
+
+    <!-- PRODUCTS ROW -->
+
+    <div class="row g-4">
+
+
+      <!-- ================= SHOE 1 ================= -->
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card product-card shadow h-100 border-0">
+
+
+          <img
+            src="images/shoesR1.jpeg"
+            class="card-img-top"
+            alt="Running Shoes">
+
+
+          <div class="card-body text-center">
+
+
+            <h4>
+
+              Running Shoes
+
+            </h4>
+
+
+            <p class="price">
+
+              ₹2,999
+
+            </p>
+
+
+            <a
+              href="#"
+              class="btn btn-danger w-100">
+
+              <i class="bi bi-cart"></i>
+
+              Add to Cart
+
+            </a>
+
+
           </div>
-        </div>
-      </section>
 
-      <!-- Trending Shoes End -->
+        </div>
+
+      </div>
+
+
+      <!-- ================= SHOE 2 ================= -->
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card product-card shadow h-100 border-0">
+
+
+          <img
+            src="images/shoesR2.jpeg"
+            class="card-img-top"
+            alt="Sports Shoes">
+
+
+          <div class="card-body text-center">
+
+
+            <h4>
+
+              Sports Shoes
+
+            </h4>
+
+
+            <p class="price">
+
+              ₹3,499
+
+            </p>
+
+
+            <a
+              href="#"
+              class="btn btn-danger w-100">
+
+              <i class="bi bi-cart"></i>
+
+              Add to Cart
+
+            </a>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= SHOE 3 ================= -->
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card product-card shadow h-100 border-0">
+
+
+          <img
+            src="images/shoesR3.jpeg"
+            class="card-img-top"
+            alt="Casual Shoes">
+
+
+          <div class="card-body text-center">
+
+
+            <h4>
+
+              Casual Shoes
+
+            </h4>
+
+
+            <p class="price">
+
+              ₹2,499
+
+            </p>
+
+
+            <a
+              href="#"
+              class="btn btn-danger w-100">
+
+              <i class="bi bi-cart"></i>
+
+              Add to Cart
+
+            </a>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= SHOE 4 ================= -->
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card product-card shadow h-100 border-0">
+
+
+          <img
+            src="images/shoesR4.jpeg"
+            class="card-img-top"
+            alt="Premium Shoes">
+
+
+          <div class="card-body text-center">
+
+
+            <h4>
+
+              Premium Shoes
+
+            </h4>
+
+
+            <p class="price">
+
+              ₹4,999
+
+            </p>
+
+
+            <a
+              href="#"
+              class="btn btn-danger w-100">
+
+              <i class="bi bi-cart"></i>
+
+              Add to Cart
+
+            </a>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+</section>
+
+<!-- ================= TRENDING SHOES END ================= -->
 
       <!-- ================= NEW ARRIVALS START ================= -->
 
