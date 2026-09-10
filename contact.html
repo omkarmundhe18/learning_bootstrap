@@ -2,26 +2,141 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bootstrap demo</title>
+
+    <title>Latur Brand Shoes</title>
+
+    <!-- Bootstrap CSS -->
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
     />
+
+    <!-- Bootstrap Icons -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- ================= CSS START ================= -->
+
+    <style>
+      /* ================= STICKY HEADER ================= */
+
+      header {
+        position: sticky;
+
+        top: 0;
+
+        z-index: 1050;
+      }
+
+      /* ================= NAVBAR LINKS ================= */
+
+      .navbar .nav-link {
+        padding: 8px 15px;
+
+        margin: 0 3px;
+
+        border-radius: 5px;
+
+        transition: all 0.3s ease;
+      }
+
+      /* ================= NAVBAR HOVER ================= */
+
+      .navbar .nav-link:hover {
+        background-color: #dc3545;
+
+        color: white !important;
+
+        transform: translateY(-2px);
+      }
+
+      /* ================= ACTIVE PAGE ================= */
+
+      .navbar .nav-link.active {
+        background-color: #dc3545;
+
+        color: white !important;
+      }
+
+      /* ================= RIGHT SIDE ICONS ================= */
+
+      .nav-icons {
+        display: flex;
+
+        gap: 20px;
+
+        align-items: center;
+      }
+
+      .nav-icons button {
+        background: transparent;
+
+        border: none;
+
+        color: white;
+
+        font-size: 22px;
+
+        cursor: pointer;
+
+        transition: all 0.3s ease;
+      }
+
+      /* ================= ICON HOVER ================= */
+
+      .nav-icons button:hover {
+        color: #dc3545;
+
+        transform: scale(1.2);
+      }
+
+      /* ================= MOBILE VIEW ================= */
+
+      @media (max-width: 991px) {
+        .navbar-nav {
+          margin-top: 15px;
+        }
+
+        .nav-icons {
+          margin-top: 15px;
+
+          margin-bottom: 10px;
+        }
+
+        .navbar .nav-link {
+          padding: 10px 15px;
+        }
+      }
+    </style>
+
+    <!-- ================= CSS END ================= -->
   </head>
+
   <body>
-    <!-- Header Start -->
+    <!-- ================= HEADER START ================= -->
+
     <header>
       <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
         <div class="container-fluid">
-          <img
-            src="images/logo (1).png"
-            alt="Bootstrap"
-            width="60"
-            height="25"
-          />
+          <!-- ================= LOGO ================= -->
+
+          <a href="index.html">
+            <img
+              src="images/logo (1).png"
+              alt="Latur Brand Shoes Logo"
+              width="60"
+              height="25"
+            />
+          </a>
+
+          <!-- ================= MOBILE TOGGLE ================= -->
+
           <button
             class="navbar-toggler"
             type="button"
@@ -33,49 +148,506 @@
           >
             <span class="navbar-toggler-icon"></span>
           </button>
+
+          <!-- ================= NAVBAR CONTENT ================= -->
+
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <!-- ================= NAVBAR MENU ================= -->
+
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="index.html"
-                  >Home</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="shoes.html">Shoes</a>
-              </li>
+              <!-- HOME -->
 
               <li class="nav-item">
-                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="index.html"> Home </a>
               </li>
 
-              <li class="nav-item">
-                <a
-                  class="nav-link active bg-danger border border-warning"
-                  href="contact.html"
-                  >Contact</a
-                >
-              </li>
+              <!-- SHOES -->
 
               <li class="nav-item">
-                <a class="nav-link" href="products.html">Bulk Orders</a>
+                <a class="nav-link" href="shoes.html"> Shoes </a>
+              </li>
+
+              <!-- ABOUT -->
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html"> About </a>
+              </li>
+
+              <!-- CONTACT -->
+
+              <li class="nav-item">
+                <a class="nav-link active" href="contact.html"> Contact </a>
+              </li>
+
+              <!-- BULK ORDERS -->
+
+              <li class="nav-item">
+                <a class="nav-link" href="products.html"> Bulk Orders </a>
               </li>
             </ul>
-            <form class="d-flex" role="search">
-              <input
-                class="form-control me-2"
-                type="search"
-                placeholder="Search"
-                aria-label="Search"
-              />
-              <button class="btn btn-danger" type="submit">Search</button>
-            </form>
+
+            <!-- ================= RIGHT SIDE ICONS ================= -->
+
+            <div class="nav-icons">
+              <!-- 🔍 SEARCH -->
+
+              <button
+                type="button"
+                title="Search"
+                data-bs-toggle="modal"
+                data-bs-target="#searchModal"
+              >
+                <i class="bi bi-search"></i>
+              </button>
+
+              <!-- 👤 LOGIN -->
+
+              <button
+                type="button"
+                title="Login"
+                data-bs-toggle="modal"
+                data-bs-target="#loginModal"
+              >
+                <i class="bi bi-person"></i>
+              </button>
+
+              <!-- 🛒 CART -->
+
+              <button
+                type="button"
+                title="Cart"
+                data-bs-toggle="modal"
+                data-bs-target="#cartModal"
+              >
+                <i class="bi bi-cart"></i>
+              </button>
+            </div>
           </div>
         </div>
       </nav>
     </header>
-    <h2>this is contact page</h2>
-    <!-- Header End -->
 
+    <!-- ================= HEADER END ================= -->
+
+    <!-- Contact Section Start -->
+
+    <section style="background-color: #212529; color: white; padding: 70px 0">
+      <div class="container">
+        <!-- Heading -->
+
+        <div class="text-center mb-5">
+          <h1 style="font-size: 45px; font-weight: bold">
+            CONTACT
+            <span style="color: #dc3545"> US </span>
+          </h1>
+
+          <p style="color: #cccccc">We'd Love To Hear From You</p>
+        </div>
+
+        <div class="row">
+          <!-- Contact Information -->
+
+          <div class="col-md-5 p-4">
+            <h2 style="font-weight: bold">GET IN TOUCH</h2>
+
+            <p style="color: #cccccc; margin-top: 20px; line-height: 1.8">
+              Have any questions about our shoes or bulk orders? Contact us and
+              our team will be happy to help you.
+            </p>
+
+            <!-- Address -->
+
+            <div style="margin-top: 30px">
+              <i
+                class="bi bi-geo-alt-fill"
+                style="font-size: 28px; color: #dc3545"
+              >
+              </i>
+
+              <h5 style="margin-top: 10px">Address</h5>
+
+              <p style="color: #cccccc">Latur, Maharashtra, India</p>
+            </div>
+
+            <!-- Phone -->
+
+            <div style="margin-top: 25px">
+              <i
+                class="bi bi-telephone-fill"
+                style="font-size: 28px; color: #dc3545"
+              >
+              </i>
+
+              <h5 style="margin-top: 10px">Phone</h5>
+
+              <p style="color: #cccccc">+91 97310 73110</p>
+            </div>
+
+            <!-- Email -->
+
+            <div style="margin-top: 25px">
+              <i
+                class="bi bi-envelope-fill"
+                style="font-size: 28px; color: #dc3545"
+              >
+              </i>
+
+              <h5 style="margin-top: 10px">Email</h5>
+
+              <p style="color: #cccccc">customercare@laturbrandshoes.com</p>
+            </div>
+
+            <!-- Social Media -->
+
+            <div style="margin-top: 30px">
+              <h5>Follow Us</h5>
+
+              <div style="display: flex; gap: 20px; margin-top: 15px">
+                <a
+                  href="https://www.instagram.com/?hl=en"
+                  style="color: white; font-size: 25px"
+                >
+                  <i class="bi bi-instagram"></i>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/"
+                  style="color: white; font-size: 25px"
+                >
+                  <i class="bi bi-facebook"></i>
+                </a>
+
+                <a
+                  href="https://web.whatsapp.com/"
+                  style="color: white; font-size: 25px"
+                >
+                  <i class="bi bi-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+
+          <div class="col-md-7 p-4">
+            <div
+              style="
+                background-color: #1a1a1a;
+                padding: 35px;
+                border-radius: 10px;
+              "
+            >
+              <h3 style="margin-bottom: 25px">SEND US A MESSAGE</h3>
+
+              <form>
+                <!-- Name -->
+
+                <div style="margin-bottom: 20px">
+                  <label style="margin-bottom: 8px"> Full Name </label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your name"
+                  />
+                </div>
+
+                <!-- Email -->
+
+                <div style="margin-bottom: 20px">
+                  <label style="margin-bottom: 8px"> Email Address </label>
+
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Enter your email"
+                  />
+                </div>
+
+                <!-- Phone -->
+
+                <div style="margin-bottom: 20px">
+                  <label style="margin-bottom: 8px"> Phone Number </label>
+
+                  <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="Enter your phone number"
+                  />
+                </div>
+
+                <!-- Subject -->
+
+                <div style="margin-bottom: 20px">
+                  <label style="margin-bottom: 8px"> Product name </label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Product Info"
+                  />
+                </div>
+
+                <!-- Message -->
+
+                <div style="margin-bottom: 20px">
+                  <label style="margin-bottom: 8px"> Message </label>
+
+                  <textarea
+                    class="form-control"
+                    rows="5"
+                    placeholder="Write your message"
+                  >
+                  </textarea>
+                </div>
+
+                <!-- Button -->
+
+                <button
+                  type="submit"
+                  class="btn btn-danger"
+                  style="padding: 12px 30px; font-weight: bold"
+                >
+                  SEND MESSAGE
+                  <i class="bi bi-send-fill"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section End -->
+
+    <!-- Map Start -->
+
+    <section style="background-color: #212529; padding: 50px 0">
+      <div class="container">
+        <h2
+          class="text-center text-white"
+          style="font-weight: bold; margin-bottom: 30px"
+        >
+          OUR
+          <span style="color: #dc3545"> LOCATION </span>
+        </h2>
+
+        <div style="border-radius: 10px; overflow: hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.9048228949223!2d76.56363247334748!3d18.39718237293527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcf83c7a62a693f%3A0x3082c10b15723f17!2sLatur%20brand%20shoes!5e0!3m2!1sen!2sin!4v1788800239628!5m2!1sen!2sin"
+            width="100%"
+            height="400"
+            style="border: 0"
+            allowfullscreen
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map End -->
+
+    <!-- Footer Strat -->
+
+    <footer
+      class="bg-danger text-white"
+      style="padding: 60px 20px; overflow-x: hidden"
+    >
+      <div class="container">
+        <div class="row g-4">
+          <!-- Column 1 -->
+          <div class="col-md-5">
+            <h1 style="font-size: 45px; font-weight: 500">
+              LATUR BRAND<br />
+              SHOES<sup style="font-size: 12px">™</sup>
+            </h1>
+
+            <p style="font-size: 12px">CRAFT AND COMFORT. FINELY BLENDED.</p>
+
+            <p style="margin-top: 30px">
+              Premium handcrafted leather footwear with braid-led identity.
+            </p>
+
+            <h5 style="margin-top: 30px">Follow Us</h5>
+
+            <div style="display: flex; gap: 20px; margin-top: 15px">
+              <a
+                href="https://www.instagram.com/"
+                style="color: white; font-size: 25px"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a
+                href="https://www.facebook.com/"
+                style="color: white; font-size: 25px"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a
+                href="https://www.whatsapp.com/"
+                style="color: white; font-size: 25px"
+              >
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="col-md-3">
+            <h4>SITEMAP</h4>
+
+            <p>Hassle-Free 7-Day Exchange</p>
+            <p>Shop</p>
+            <p>Founder's Note</p>
+            <p>Our Process</p>
+            <p>Braidology</p>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="col-md-4">
+            <h4>CONTACT</h4>
+
+            <p>customercare@veniword.com</p>
+            <p>+91 97310 73110</p>
+
+            <h4 style="margin-top: 35px">USEFUL LINKS</h4>
+
+            <p>Shipping Policy</p>
+            <p>FAQs</p>
+
+            <p style="margin-top: 35px">© 2026 Venil</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Footer End  -->
+
+    <!-- ================= SEARCH MODAL ================= -->
+
+    <div class="modal fade" id="searchModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title">
+              <i class="bi bi-search"></i> Search Shoes
+            </h5>
+
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Search shoes..."
+            />
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+
+            <button type="button" class="btn btn-danger">Search</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="modal fade" id="loginModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title"><i class="bi bi-person"></i> Login</h5>
+
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Email Address</label>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter your email"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Password</label>
+
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Enter your password"
+                />
+              </div>
+
+              <button type="submit" class="btn btn-danger w-100">Login</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= CART MODAL ================= -->
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title"><i class="bi bi-cart"></i> Your Cart</h5>
+
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <i class="bi bi-cart-x" style="font-size: 60px; color: #dc3545">
+            </i>
+
+            <h4 class="mt-3">Your Cart is Empty</h4>
+
+            <p class="text-muted">Add some amazing shoes to your cart!</p>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+
+            <a href="shoes.html" class="btn btn-danger"> Shop Now </a>
+          </div>
+        </div>
+      </div>
+    </div>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
